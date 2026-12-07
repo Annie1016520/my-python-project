@@ -13,3 +13,4 @@ def test_multiply_positive():
 def test_multiply_zero():
     # 使用assert验证multiply(2,0)的结果等于0
     assert multiply(2, 0) == 0
+# test
